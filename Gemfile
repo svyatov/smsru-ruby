@@ -10,9 +10,9 @@ gem "rake", "~> 13.4"
 
 gem "minitest", "~> 6.1"
 gem "vcr", "~> 6.4"
-gem "webmock", "~> 3.36"
+gem "webmock", "~> 3.42"
 
-gem "rubocop", "~> 1.92"
+gem "rubocop", "~> 1.93"
 gem "rubocop-minitest", "~> 0.41"
 
 gem "rbs", "~> 4.2", require: false
