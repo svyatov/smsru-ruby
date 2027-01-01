@@ -15,7 +15,7 @@ gem "webmock", "~> 4.2"
 gem "rubocop", "~> 1.93"
 gem "rubocop-minitest", "~> 0.41"
 
-gem "rbs", "~> 4.3", require: false
+gem "rbs", "~> 4.4", require: false
 gem "steep", "~> 2.2", require: false
 
 gem "yard", "~> 0.9", require: false
